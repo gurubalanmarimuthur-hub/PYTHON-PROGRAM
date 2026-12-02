@@ -1,0 +1,10 @@
+a=int(input("Enter the value:"))
+print(=)
+print(+=)
+print(-=)
+print(/=)
+print(//=)
+print(**)
+print(&=)
+print(\|)
+
